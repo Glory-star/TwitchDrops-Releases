@@ -61,7 +61,7 @@ Twitch Drops — портативное Windows-приложение для пр
 
 ## Предупреждение Windows SmartScreen
 
-У `TwitchDrops.exe` версии 2026.11.27.76 нет подписи издателя Windows. При запуске скачанного файла SmartScreen может показать «Система Windows защитила ваш компьютер» или указать «Неизвестный издатель». Это предупреждение о репутации файла или издателя. Если антивирус обнаружит угрозу, он сообщит об этом отдельно. [Документация Microsoft](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
+Если у скачанного `TwitchDrops.exe` нет подписи издателя Windows, SmartScreen при запуске может показать «Система Windows защитила ваш компьютер» или указать «Неизвестный издатель». Это предупреждение о репутации файла или издателя. Если антивирус обнаружит угрозу, он сообщит об этом отдельно. [Документация Microsoft](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
 
 ## Проверка обновлений
 
@@ -103,7 +103,7 @@ Twitch Drops — портативна програма для Windows x64, як�
 
 ### SmartScreen і оновлення
 
-У EXE версії 2026.11.27.76 немає підпису видавця Windows. SmartScreen може попередити про невідому програму або видавця. Це перевірка репутації. Про виявлення загрози антивірус повідомляє окремо. [Документація Microsoft](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
+Якщо завантажений EXE не має підпису видавця Windows, SmartScreen може попередити про невідому програму або видавця. Це перевірка репутації. Про виявлення загрози антивірус повідомляє окремо. [Документація Microsoft](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
 
 Виберіть **Налаштування → Додатково → Перевірити оновлення**. Там само можна ввімкнути автоматичні оновлення. Перед встановленням програма перевіряє підпис файла з версією та контрольну суму EXE. Автоматичне встановлення відбувається після зупинки перегляду, після чого програма відкривається з тим самим профілем.
 
@@ -139,7 +139,7 @@ Enter your password on the Twitch website in your regular browser. The local set
 
 ### SmartScreen and updates
 
-The version 2026.11.27.76 EXE has no Windows publisher signature. SmartScreen may warn about an unrecognized app or publisher based on reputation. Your antivirus reports a threat detection separately. [Microsoft documentation](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
+If the downloaded EXE has no Windows publisher signature, SmartScreen may warn about an unrecognized app or publisher based on reputation. Your antivirus reports a threat detection separately. [Microsoft documentation](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
 
 Open **Settings → Advanced → Check for updates**. You can also enable automatic updates there. Before installing an update, the app verifies the signature on the release information and checks the downloaded EXE against its checksum. Automatic installation waits for viewing to stop, then the app restarts with the same profile.
 

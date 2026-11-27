@@ -46,18 +46,11 @@ Twitch Drops — портативное Windows-приложение для пр
 
 ### Как подключить аккаунт Twitch
 
-<details>
-<summary>Скриншоты входа</summary>
+**Скриншоты входа**
 
-**Шаг 1. Нажмите «Войти в Twitch» в главном окне**
-
-![Шаг 1. Нажмите «Войти в Twitch» в главном окне](./01-open-sign-in.jpg)
-
-**Шаги 2–4. Перетащите кнопку на панель закладок, откройте Twitch и подтвердите подключение**
-
-![Шаги 2–4. Перетащите кнопку на панель закладок, откройте Twitch и подтвердите подключение](./02-bookmark-and-twitch.jpg)
-
-</details>
+| Шаг 1. Нажмите «Войти в Twitch» в главном окне | Шаги 2–4. Перетащите кнопку на панель закладок, откройте Twitch и подтвердите подключение |
+| --- | --- |
+| <a href="./01-open-sign-in.jpg"><img src="./01-open-sign-in.jpg" width="360" alt="Шаг 1. Нажмите «Войти в Twitch» в главном окне"></a> | <a href="./02-bookmark-and-twitch.jpg"><img src="./02-bookmark-and-twitch.jpg" width="360" alt="Шаги 2–4. Перетащите кнопку на панель закладок, откройте Twitch и подтвердите подключение"></a> |
 
 
 **Что передаётся при входе.** Закладка передаёт локальному приложению токен действующей сессии Twitch и, если он есть, идентификатор устройства Twitch. Пароль, коды двухфакторной аутентификации, история браузера, закладки и данные других сайтов в этом шаге не передаются. Токен позволяет приложению действовать от имени аккаунта в рамках сессии Twitch, поэтому храните папку `data` у себя.
@@ -105,18 +98,11 @@ Twitch Drops — портативна програма для Windows x64, як�
 
 #### Як підключити акаунт Twitch
 
-<details>
-<summary>Знімки екрана для входу</summary>
+**Знімки екрана для входу**
 
-**Крок 1. Натисніть кнопку входу в Twitch у головному вікні**
-
-![Крок 1. Натисніть кнопку входу в Twitch у головному вікні](./01-open-sign-in.jpg)
-
-**Кроки 2–4. Перетягніть кнопку на панель закладок, відкрийте Twitch і підтвердьте підключення**
-
-![Кроки 2–4. Перетягніть кнопку на панель закладок, відкрийте Twitch і підтвердьте підключення](./02-bookmark-and-twitch.jpg)
-
-</details>
+| Крок 1. Натисніть кнопку входу в Twitch у головному вікні | Кроки 2–4. Перетягніть кнопку на панель закладок, відкрийте Twitch і підтвердьте підключення |
+| --- | --- |
+| <a href="./01-open-sign-in.jpg"><img src="./01-open-sign-in.jpg" width="360" alt="Крок 1. Натисніть кнопку входу в Twitch у головному вікні"></a> | <a href="./02-bookmark-and-twitch.jpg"><img src="./02-bookmark-and-twitch.jpg" width="360" alt="Кроки 2–4. Перетягніть кнопку на панель закладок, відкрийте Twitch і підтвердьте підключення"></a> |
 
 
 **Що передається під час входу.** Закладка передає локальній програмі токен чинної сесії Twitch і, якщо він є, ідентифікатор пристрою Twitch. Пароль, коди двофакторної автентифікації, історія браузера, закладки та дані інших сайтів на цьому кроці не передаються. Токен дозволяє програмі діяти від імені акаунта в межах сесії Twitch, тому зберігайте папку `data` в себе.
@@ -155,18 +141,11 @@ Rewards depend on campaign rules and whether an eligible channel is live. Some r
 
 #### How to connect your Twitch account
 
-<details>
-<summary>Sign-in screenshots</summary>
+**Sign-in screenshots**
 
-**Step 1. Select the Twitch sign-in button in the main window**
-
-![Step 1. Select the Twitch sign-in button in the main window](./01-open-sign-in.jpg)
-
-**Steps 2–4. Drag the button to the bookmarks bar, open Twitch, and confirm the connection**
-
-![Steps 2–4. Drag the button to the bookmarks bar, open Twitch, and confirm the connection](./02-bookmark-and-twitch.jpg)
-
-</details>
+| Step 1. Select the Twitch sign-in button in the main window | Steps 2–4. Drag the button to the bookmarks bar, open Twitch, and confirm the connection |
+| --- | --- |
+| <a href="./01-open-sign-in.jpg"><img src="./01-open-sign-in.jpg" width="360" alt="Step 1. Select the Twitch sign-in button in the main window"></a> | <a href="./02-bookmark-and-twitch.jpg"><img src="./02-bookmark-and-twitch.jpg" width="360" alt="Steps 2–4. Drag the button to the bookmarks bar, open Twitch, and confirm the connection"></a> |
 
 
 **What is shared during sign-in.** The bookmark sends the current Twitch session token and, if available, the Twitch device identifier to the local app. This step does not send your password, two-factor authentication codes, browsing history, bookmarks, or data from other websites. The token lets the app act as your account within that Twitch session, so keep your `data` folder private.

@@ -63,19 +63,56 @@ Twitch Drops — портативное Windows-приложение для пр
 
 ## Українська
 
-Twitch Drops для Windows допомагає вибрати пріоритетні ігри, дивитися трансляції у фоновому режимі й відстежувати хвилини, підтверджені Twitch.
+### Для чого потрібен Twitch Drops
 
-[Завантажити ZIP](https://github.com/Glory-star/TwitchDrops-Releases/releases/latest/download/TwitchDrops-portable.zip) · [Історія випусків](https://github.com/Glory-star/TwitchDrops-Releases/releases)
+Twitch Drops — портативна програма для Windows x64, яка допомагає переглядати трансляції з нагородами Twitch. Вона підбирає канали за пріоритетами ігор, показує підтверджені Twitch хвилини та може забирати доступні нагороди, якщо ввімкнено автоматичне отримання нагород. Вікно можна згорнути в системний трей. Для різних акаунтів можна створювати окремі профілі.
 
-Розпакуйте архів в окрему папку, наприклад `%USERPROFILE%\TwitchDrops`. Якщо завантажили EXE окремо, перемістіть його в цю папку. Перед запуском перевірте файл антивірусом. Запустіть TwitchDrops.exe із цієї папки й підключіть акаунт Twitch. Оновлення доступні в розділі **Налаштування → Додатково**.
+Нагороди залежать від правил кампанії та наявності відповідного каналу в ефірі. Для деяких нагород Twitch вимагає прив’язати ігровий акаунт.
+
+### Перший запуск
+
+1. Завантажте [TwitchDrops-portable.zip](https://github.com/Glory-star/TwitchDrops-Releases/releases/latest/download/TwitchDrops-portable.zip) з офіційного випуску.
+2. У Провіднику натисніть архів правою кнопкою миші й виберіть **Видобути все**. Видобудьте файли в окрему папку, наприклад `%USERPROFILE%\TwitchDrops`. Якщо завантажили EXE окремо, спочатку перемістіть його в цю папку. Запускайте EXE звідти, поза архівом.
+3. Перед запуском перевірте файл антивірусом. У Провіднику натисніть EXE правою кнопкою миші та виберіть **Перевірити за допомогою Microsoft Defender**. У Windows 11 ця команда може бути в меню **Показати додаткові параметри**. [Інструкція Microsoft](https://support.microsoft.com/en-us/windows/experience/scan-an-item-with-windows-security).
+4. Якщо антивірус виявив загрозу, не запускайте файл. Якщо файл у карантині, залиште його там. Повідомте автору версію програми й назву виявленої загрози.
+5. Запустіть `TwitchDrops.exe` зі звичайними правами користувача. Натисніть кнопку входу в Twitch і виконайте інструкції в браузері. Потім виберіть ігри та почніть перегляд.
+
+### Вхід і дані профілю
+
+Вводьте пароль на сайті Twitch у звичайному браузері. На локальній сторінці ви підтверджуєте передавання сесії Twitch програмі на цьому комп’ютері. Сесія потрібна для перевірки прогресу й отримання нагород. За стандартного запуску налаштування, статистика та дані браузерного профілю зберігаються в папці `data` поруч із EXE. Якщо ділитеся програмою, надсилайте посилання на офіційний випуск, без папки `data`.
+
+### SmartScreen і оновлення
+
+У EXE версії 2026.11.27.76 немає підпису видавця Windows. SmartScreen може попередити про невідому програму або видавця. Це перевірка репутації. Про виявлення загрози антивірус повідомляє окремо. [Документація Microsoft](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
+
+Виберіть **Налаштування → Додатково → Перевірити оновлення**. Там само можна ввімкнути автоматичні оновлення. Перед встановленням програма перевіряє підпис файла з версією та контрольну суму EXE. Автоматичне встановлення відбувається після зупинки перегляду, після чого програма відкривається з тим самим профілем.
 
 ## English
 
-Twitch Drops for Windows lets you prioritize games, watch streams from the system tray, and track minutes confirmed by Twitch.
+### What Twitch Drops does
 
-[Download ZIP](https://github.com/Glory-star/TwitchDrops-Releases/releases/latest/download/TwitchDrops-portable.zip) · [Release history](https://github.com/Glory-star/TwitchDrops-Releases/releases)
+Twitch Drops is a portable Windows x64 app for watching streams that offer Twitch rewards. It selects channels based on your game priorities, shows watch time confirmed by Twitch, and can claim available rewards if auto-claim is enabled. You can minimize the window to the system tray and use separate profiles for different accounts.
 
-Extract the ZIP into a dedicated folder such as `%USERPROFILE%\TwitchDrops`. If you download the EXE separately, move it into that folder first. Scan it with your antivirus, then run TwitchDrops.exe from that folder and connect your Twitch account. Update controls are available under **Settings → Advanced**.
+Rewards depend on campaign rules and whether an eligible channel is live. Some rewards require linking a game account to Twitch.
+
+### First run
+
+1. Download [TwitchDrops-portable.zip](https://github.com/Glory-star/TwitchDrops-Releases/releases/latest/download/TwitchDrops-portable.zip) from the official release.
+2. In File Explorer, right-click the ZIP and choose **Extract All**. Extract it into a dedicated folder such as `%USERPROFILE%\TwitchDrops`. If you download the EXE separately, move it into that folder first. Run the EXE from the extracted folder, outside the ZIP.
+3. Scan the file with your antivirus before running it. In File Explorer, right-click the EXE and choose **Scan with Microsoft Defender**. On Windows 11, this option may be under **Show more options**. [Microsoft instructions](https://support.microsoft.com/en-us/windows/experience/scan-an-item-with-windows-security).
+4. If your antivirus reports a threat, leave the file unopened. If the file is quarantined, leave it there. Send the author the app version and the detection name.
+5. Run `TwitchDrops.exe` as a standard user. Select the Twitch sign-in button and follow the instructions in your browser. Then choose your games and start watching.
+
+### Sign-in and profile data
+
+Enter your password on the Twitch website in your regular browser. The local setup page asks you to confirm sharing your Twitch session with the app on this computer. The session lets the app check your progress and claim rewards. By default, settings, statistics, and browser profile data are stored in the `data` folder next to the EXE. Share the official release link and keep your `data` folder private.
+
+### SmartScreen and updates
+
+The version 2026.11.27.76 EXE has no Windows publisher signature. SmartScreen may warn about an unrecognized app or publisher based on reputation. Your antivirus reports a threat detection separately. [Microsoft documentation](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
+
+Open **Settings → Advanced → Check for updates**. You can also enable automatic updates there. Before installing an update, the app verifies the signature on the release information and checks the downloaded EXE against its checksum. Automatic installation waits for viewing to stop, then the app restarts with the same profile.
+
 
 ---
 

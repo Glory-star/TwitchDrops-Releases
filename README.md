@@ -24,9 +24,17 @@
 
 ## Первый запуск
 
-1. Скачайте архив по кнопке выше и распакуйте его в отдельную папку.
-2. Запустите `TwitchDrops.exe` и нажмите **«Войти в Twitch»**. Программа откроет инструкцию в браузере.
-3. После подключения аккаунта выберите игры в настройках и нажмите **«Начать просмотр»**.
+1. Скачайте **TwitchDrops-portable.zip** из [официального раздела Releases](https://github.com/Glory-star/TwitchDrops-Releases/releases/latest).
+2. В Проводнике нажмите на архив правой кнопкой → **Извлечь всё**. Выберите отдельную папку, например `%USERPROFILE%\TwitchDrops`. Если скачали `TwitchDrops.exe` отдельно, сначала переместите его в эту папку. Запускайте файл из распакованной папки.
+3. Перед запуском проверьте `TwitchDrops.exe` антивирусом. В Проводнике нажмите на файл правой кнопкой → **Проверить с помощью Microsoft Defender**. В Windows 11 пункт может быть в меню **Показать дополнительные параметры**. [Инструкция Microsoft](https://support.microsoft.com/en-us/windows/experience/scan-an-item-with-windows-security).
+4. Если антивирус обнаружит угрозу, оставьте файл в карантине и сообщите автору версию приложения и название обнаружения.
+5. Запустите `TwitchDrops.exe`, нажмите **«Войти в Twitch»** и следуйте инструкции в браузере. Затем выберите игры и нажмите **«Начать просмотр»**.
+
+Храните приложение в одной папке. При стандартном запуске рядом с ним создаётся папка `data` для настроек и профиля. Для запуска достаточно обычных прав пользователя.
+
+## Проверка обновлений
+
+Встроенное обновление проверяет цифровую подпись файла с версией и контрольную сумму скачанного `TwitchDrops.exe` перед установкой. Так приложение проверяет подлинность и целостность пакета. Проверка файла антивирусом при первом скачивании выполняется отдельно.
 
 ## Обновления
 
@@ -38,7 +46,7 @@ Twitch Drops для Windows допомагає вибрати пріоритет
 
 [Завантажити ZIP](https://github.com/Glory-star/TwitchDrops-Releases/releases/latest/download/TwitchDrops-portable.zip) · [Історія випусків](https://github.com/Glory-star/TwitchDrops-Releases/releases)
 
-Розпакуйте архів, запустіть TwitchDrops.exe й підключіть акаунт Twitch. Оновлення доступні в розділі **Налаштування → Додатково**.
+Розпакуйте архів в окрему папку, наприклад `%USERPROFILE%\TwitchDrops`. Якщо завантажили EXE окремо, перемістіть його в цю папку. Перед запуском перевірте файл антивірусом. Запустіть TwitchDrops.exe із цієї папки й підключіть акаунт Twitch. Оновлення доступні в розділі **Налаштування → Додатково**.
 
 ## English
 
@@ -46,7 +54,7 @@ Twitch Drops for Windows lets you prioritize games, watch streams from the syste
 
 [Download ZIP](https://github.com/Glory-star/TwitchDrops-Releases/releases/latest/download/TwitchDrops-portable.zip) · [Release history](https://github.com/Glory-star/TwitchDrops-Releases/releases)
 
-Extract the archive, run TwitchDrops.exe, and connect your Twitch account. Update controls are available under **Settings → Advanced**.
+Extract the ZIP into a dedicated folder such as `%USERPROFILE%\TwitchDrops`. If you download the EXE separately, move it into that folder first. Scan it with your antivirus, then run TwitchDrops.exe from that folder and connect your Twitch account. Update controls are available under **Settings → Advanced**.
 
 ---
 

@@ -44,6 +44,14 @@ Twitch Drops — портативное Windows-приложение для пр
 
 ## Вход, данные и обновления
 
+### Как подключить аккаунт Twitch
+
+1. В приложении нажмите **«Войти в Twitch»**. В браузере по умолчанию откроется локальная страница подключения на этом компьютере.
+2. Перетащите кнопку подключения с этой страницы на панель закладок браузера. Если панель скрыта, воспользуйтесь подсказкой на странице.
+3. Откройте Twitch по кнопке на странице подключения. Если вход уже выполнен, переходите дальше. Если Twitch запросит пароль, вводите его только на сайте Twitch.
+4. На вкладке Twitch нажмите добавленную закладку и подтвердите передачу сессии локальному приложению. Сессия даёт приложению доступ к аккаунту для проверки прогресса и получения наград. Подтверждайте передачу только при подключении, которое вы начали сами.
+5. Когда приложение подтвердит вход, закройте страницу подключения и удалите временную закладку. При следующих запусках приложение использует сохранённую сессию, пока она действительна. Храните папку профиля у себя.
+
 - **Вход через Twitch.** Пароль вводится на сайте Twitch в обычном браузере. По инструкции на локальной странице вы подтверждаете передачу сохранённой сессии Twitch приложению на этом компьютере. Сессия нужна, чтобы Twitch мог показать ваш прогресс и обработать получение наград. Подключайте только свой аккаунт и держите папку профиля у себя.
 - **Данные профиля.** При стандартном запуске папка `data` рядом с `TwitchDrops.exe` хранит настройки, статистику и данные браузерного профиля. Для разных аккаунтов используйте отдельные профили. Если делитесь программой, отправляйте архив из Releases, без своей папки `data`.
 - **Первая загрузка.** Официальные сборки публикуются в этом репозитории в разделе Releases. Перед первым запуском используйте проверку антивирусом из инструкции выше. Папка для приложения нужна для порядка и хранения данных профиля.
@@ -79,6 +87,14 @@ Twitch Drops — портативна програма для Windows x64, як�
 
 ### Вхід і дані профілю
 
+#### Як підключити акаунт Twitch
+
+1. У програмі натисніть кнопку входу в Twitch. У браузері за замовчуванням відкриється локальна сторінка підключення на цьому комп’ютері.
+2. Перетягніть кнопку підключення зі сторінки на панель закладок. Якщо панель прихована, скористайтеся підказкою на сторінці.
+3. Відкрийте Twitch кнопкою на сторінці підключення. Якщо ви вже ввійшли, переходьте далі. Якщо Twitch запитає пароль, вводьте його лише на сайті Twitch.
+4. На вкладці Twitch натисніть додану закладку й підтвердьте передавання сесії локальній програмі. Сесія дає програмі доступ до акаунта для перевірки прогресу й отримання нагород. Підтверджуйте передавання лише для підключення, яке ви розпочали самі.
+5. Після підтвердження входу закрийте сторінку підключення й видаліть тимчасову закладку. Під час наступних запусків програма використовує збережену сесію, доки вона дійсна. Зберігайте папку профілю в себе.
+
 Вводьте пароль на сайті Twitch у звичайному браузері. На локальній сторінці ви підтверджуєте передавання сесії Twitch програмі на цьому комп’ютері. Сесія потрібна для перевірки прогресу й отримання нагород. За стандартного запуску налаштування, статистика та дані браузерного профілю зберігаються в папці `data` поруч із EXE. Якщо ділитеся програмою, надсилайте посилання на офіційний випуск, без папки `data`.
 
 ### SmartScreen і оновлення
@@ -104,6 +120,14 @@ Rewards depend on campaign rules and whether an eligible channel is live. Some r
 5. Run `TwitchDrops.exe` as a standard user. Select the Twitch sign-in button and follow the instructions in your browser. Then choose your games and start watching.
 
 ### Sign-in and profile data
+
+#### How to connect your Twitch account
+
+1. Select the Twitch sign-in button in the app. A local setup page on this computer opens in your default browser.
+2. Drag the connect button from the setup page to your browser’s bookmarks bar. If the bar is hidden, follow the tip on the setup page.
+3. Open Twitch using the button on the setup page. If you are already signed in, continue. If Twitch asks for your password, enter it only on the Twitch website.
+4. On the Twitch tab, click the bookmark and confirm sharing your Twitch session with the local app. This session gives the app account access to check progress and claim rewards. Confirm only when you initiated the connection yourself.
+5. Once the app confirms sign-in, close the setup page and remove the temporary bookmark. The app reuses the saved session on later launches while it remains valid. Keep your profile folder private.
 
 Enter your password on the Twitch website in your regular browser. The local setup page asks you to confirm sharing your Twitch session with the app on this computer. The session lets the app check your progress and claim rewards. By default, settings, statistics, and browser profile data are stored in the `data` folder next to the EXE. Share the official release link and keep your `data` folder private.
 

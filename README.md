@@ -12,7 +12,7 @@
 ![Платформа](https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0-Windows_x64-303449)
 [![Скачивания ZIP](https://img.shields.io/endpoint?url=https%3A%2F%2Fshieldcn.dev%2Fgithub%2Fdownloads-asset%2FGlory-star%2FTwitchDrops-Releases%2FTwitchDrops-portable.zip%2Fshields.json&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20ZIP&color=9146ff)](https://github.com/Glory-star/TwitchDrops-Releases/releases)
 
-[История версий](https://github.com/Glory-star/TwitchDrops-Releases/releases) · [Українська](#українська) · [English](#english)
+[Страница загрузки / Download page](https://glory-star.github.io/TwitchDrops-Releases/) · [История версий](https://github.com/Glory-star/TwitchDrops-Releases/releases) · [Українська](#українська) · [English](#english)
 
 </div>
 

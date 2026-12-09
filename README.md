@@ -6,13 +6,13 @@
 
 Собирайте награды Twitch, ставьте игры в очередь и следите за прогрессом из одного окна.
 
-[![Скачать Twitch Drops для Windows](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-9146FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Glory-star/TwitchDrops-Releases/releases/latest/download/TwitchDrops-portable.zip)
+[![Скачать Twitch Drops для Windows](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-9146FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Glory-star/TwitchDrops-Farmer/releases/latest/download/TwitchDrops-portable.zip)
 
-[![Последняя версия](https://img.shields.io/github/v/release/Glory-star/TwitchDrops-Releases?label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=9146ff)](https://github.com/Glory-star/TwitchDrops-Releases/releases/latest)
+[![Последняя версия](https://img.shields.io/github/v/release/Glory-star/TwitchDrops-Farmer?label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=9146ff)](https://github.com/Glory-star/TwitchDrops-Farmer/releases/latest)
 ![Платформа](https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0-Windows_x64-303449)
-[![Скачивания ZIP](https://img.shields.io/endpoint?url=https%3A%2F%2Fshieldcn.dev%2Fgithub%2Fdownloads-asset%2FGlory-star%2FTwitchDrops-Releases%2FTwitchDrops-portable.zip%2Fshields.json&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20ZIP&color=9146ff)](https://github.com/Glory-star/TwitchDrops-Releases/releases)
+[![Скачивания ZIP](https://img.shields.io/endpoint?url=https%3A%2F%2Fshieldcn.dev%2Fgithub%2Fdownloads-asset%2FGlory-star%2FTwitchDrops-Farmer%2FTwitchDrops-portable.zip%2Fshields.json&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20ZIP&color=9146ff)](https://github.com/Glory-star/TwitchDrops-Farmer/releases)
 
-[Страница загрузки / Download page](https://glory-star.github.io/TwitchDrops-Releases/) · [История версий](https://github.com/Glory-star/TwitchDrops-Releases/releases) · [Українська](#українська) · [English](#english)
+[Страница загрузки / Download page](https://glory-star.github.io/TwitchDrops-Farmer/) · [История версий](https://github.com/Glory-star/TwitchDrops-Farmer/releases) · [Українська](#українська) · [English](#english)
 
 </div>
 
@@ -35,7 +35,7 @@ Twitch Drops — портативное Windows-приложение для пр
 
 ## Первый запуск
 
-1. Скачайте **TwitchDrops-portable.zip** из [официального раздела Releases](https://github.com/Glory-star/TwitchDrops-Releases/releases/latest).
+1. Скачайте **TwitchDrops-portable.zip** из [официального раздела Releases](https://github.com/Glory-star/TwitchDrops-Farmer/releases/latest).
 2. В Проводнике нажмите на архив правой кнопкой → **Извлечь всё**. Выберите отдельную папку, например `%USERPROFILE%\TwitchDrops`. Если скачали `TwitchDrops.exe` отдельно, сначала переместите его в эту папку. Запускайте файл из распакованной папки.
 3. Перед запуском проверьте `TwitchDrops.exe` антивирусом. В Проводнике нажмите на файл правой кнопкой → **Проверить с помощью Microsoft Defender**. В Windows 11 пункт может быть в меню **Показать дополнительные параметры**. [Инструкция Microsoft](https://support.microsoft.com/en-us/windows/experience/scan-an-item-with-windows-security).
 4. Если антивирус **сообщил об угрозе**, не запускайте файл. Если файл помещён в карантин, оставьте его там. Сообщите автору версию приложения и название обнаружения.
@@ -89,7 +89,7 @@ Twitch Drops — портативна програма для Windows x64, як�
 
 ### Перший запуск
 
-1. Завантажте [TwitchDrops-portable.zip](https://github.com/Glory-star/TwitchDrops-Releases/releases/latest/download/TwitchDrops-portable.zip) з офіційного випуску.
+1. Завантажте [TwitchDrops-portable.zip](https://github.com/Glory-star/TwitchDrops-Farmer/releases/latest/download/TwitchDrops-portable.zip) з офіційного випуску.
 2. У Провіднику натисніть архів правою кнопкою миші й виберіть **Видобути все**. Видобудьте файли в окрему папку, наприклад `%USERPROFILE%\TwitchDrops`. Якщо завантажили EXE окремо, спочатку перемістіть його в цю папку. Запускайте EXE звідти, поза архівом.
 3. Перед запуском перевірте файл антивірусом. У Провіднику натисніть EXE правою кнопкою миші та виберіть **Перевірити за допомогою Microsoft Defender**. У Windows 11 ця команда може бути в меню **Показати додаткові параметри**. [Інструкція Microsoft](https://support.microsoft.com/en-us/windows/experience/scan-an-item-with-windows-security).
 4. Якщо антивірус виявив загрозу, не запускайте файл. Якщо файл у карантині, залиште його там. Повідомте автору версію програми й назву виявленої загрози.
@@ -132,7 +132,7 @@ Rewards depend on campaign rules and whether an eligible channel is live. Some r
 
 ### First run
 
-1. Download [TwitchDrops-portable.zip](https://github.com/Glory-star/TwitchDrops-Releases/releases/latest/download/TwitchDrops-portable.zip) from the official release.
+1. Download [TwitchDrops-portable.zip](https://github.com/Glory-star/TwitchDrops-Farmer/releases/latest/download/TwitchDrops-portable.zip) from the official release.
 2. In File Explorer, right-click the ZIP and choose **Extract All**. Extract it into a dedicated folder such as `%USERPROFILE%\TwitchDrops`. If you download the EXE separately, move it into that folder first. Run the EXE from the extracted folder, outside the ZIP.
 3. Scan the file with your antivirus before running it. In File Explorer, right-click the EXE and choose **Scan with Microsoft Defender**. On Windows 11, this option may be under **Show more options**. [Microsoft instructions](https://support.microsoft.com/en-us/windows/experience/scan-an-item-with-windows-security).
 4. If your antivirus reports a threat, leave the file unopened. If the file is quarantined, leave it there. Send the author the app version and the detection name.

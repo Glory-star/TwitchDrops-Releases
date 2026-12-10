@@ -11,6 +11,7 @@
 [![Последняя версия](https://img.shields.io/github/v/release/Glory-star/TwitchDrops-Farmer?label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=9146ff)](https://github.com/Glory-star/TwitchDrops-Farmer/releases/latest)
 ![Платформа](https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0-Windows_x64-303449)
 [![Скачивания ZIP](https://img.shields.io/endpoint?url=https%3A%2F%2Fshieldcn.dev%2Fgithub%2Fdownloads-asset%2FGlory-star%2FTwitchDrops-Farmer%2FTwitchDrops-portable.zip%2Fshields.json&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20ZIP&color=9146ff)](https://github.com/Glory-star/TwitchDrops-Farmer/releases)
+[![Скачивания EXE](https://img.shields.io/endpoint?url=https%3A%2F%2Fshieldcn.dev%2Fgithub%2Fdownloads-asset%2FGlory-star%2FTwitchDrops-Farmer%2FTwitchDrops.exe%2Fshields.json&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20EXE&color=9146ff)](https://github.com/Glory-star/TwitchDrops-Farmer/releases)
 
 [Страница загрузки / Download page](https://glory-star.github.io/TwitchDrops-Farmer/) · [История версий](https://github.com/Glory-star/TwitchDrops-Farmer/releases) · [Українська](#українська) · [English](#english)
 
